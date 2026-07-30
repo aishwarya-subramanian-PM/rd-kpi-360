@@ -74,6 +74,62 @@ Ultimately, this project demonstrates how analytics, visualization, and structur
 
 ---
 
+# Dashboard Walkthrough
+
+## 1. Portfolio Overview
+
+Portfolio-level KPIs provide a high-level summary of operational health across all R&D programs.
+
+![Portfolio Overview](images/portfolio-overview.png)
+
+---
+
+## 2. Risk Filter
+
+Users can filter programs by risk level to quickly identify high-priority initiatives.
+
+![Risk Filter](images/risk-filter.png)
+
+---
+
+## 3. Program Drill-Down
+
+Selecting a program reveals its owner, therapeutic area, development stage, strategic priority, and overall health.
+
+![Program Drill-Down](images/program-drilldown.png)
+
+---
+
+## 4. Milestone Timeline
+
+The milestone timeline visualizes baseline dates, forecast dates, and milestone status across the program lifecycle.
+
+![Milestone Timeline](images/milestone-timeline.png)
+
+---
+
+## 5. Milestone Forecast
+
+Forecast views help portfolio teams understand expected delays and their downstream impact.
+
+![Milestone Forecast](images/milestone-forecast.png)
+
+---
+
+## 6. Recommended Actions
+
+Rule-based recommendations surface operational interventions based on milestone delays and risk thresholds.
+
+![Recommended Actions](images/recommended-actions.png)
+
+---
+
+## 7. Decision Capture
+
+Leaders can accept, modify, or reject recommendations while recording rationale, ownership, and follow-up actions.
+
+![Decision Capture](images/decision-capture.png)
+
 # System Architecture
 
 ```text
