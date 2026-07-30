@@ -1,0 +1,21 @@
+program_id,program_name,therapeutic_area,development_stage,program_owner,strategic_priority,start_date,target_completion_date
+P001,Program Horizon 01,Oncology,Phase I,Program Lead 01,Core,2024-02-17,2026-02-14
+P002,Program Horizon 02,Oncology,Phase III,Program Lead 02,Core,2025-04-18,2027-06-12
+P003,Program Horizon 03,Oncology,Discovery,Program Lead 03,Core,2024-04-07,2028-01-01
+P004,Program Horizon 04,Vaccines,Phase III,Program Lead 04,Core,2025-04-23,2027-12-25
+P005,Program Horizon 05,Vaccines,Phase II,Program Lead 05,Core,2024-05-07,2026-10-31
+P006,Program Horizon 06,Oncology,Preclinical,Program Lead 06,Exploratory,2024-08-30,2027-08-04
+P007,Program Horizon 07,Neurology,Preclinical,Program Lead 07,Core,2024-09-26,2028-01-05
+P008,Program Horizon 08,Oncology,Discovery,Program Lead 08,Growth,2023-10-13,2027-01-14
+P009,Program Horizon 09,Neurology,Phase III,Program Lead 09,Growth,2025-08-25,2029-01-11
+P010,Program Horizon 10,Rare Disease,Phase III,Program Lead 10,Core,2023-08-29,2025-04-08
+P011,Program Horizon 11,Vaccines,Phase I,Program Lead 11,Exploratory,2024-11-10,2026-09-02
+P012,Program Horizon 12,Vaccines,Preclinical,Program Lead 12,Exploratory,2024-03-09,2027-08-01
+P013,Program Horizon 13,Immunology,Phase I,Program Lead 13,Core,2025-09-22,2027-05-08
+P014,Program Horizon 14,Rare Disease,Phase I,Program Lead 14,Growth,2025-04-08,2027-03-15
+P015,Program Horizon 15,Immunology,Phase I,Program Lead 15,Growth,2024-02-21,2027-07-22
+P016,Program Horizon 16,Oncology,Phase III,Program Lead 16,Exploratory,2025-05-02,2028-03-13
+P017,Program Horizon 17,Immunology,Preclinical,Program Lead 17,Growth,2025-06-10,2029-10-20
+P018,Program Horizon 18,Vaccines,Preclinical,Program Lead 18,Exploratory,2024-11-09,2027-09-27
+P019,Program Horizon 19,Immunology,Discovery,Program Lead 19,Growth,2025-01-04,2026-09-10
+P020,Program Horizon 20,Oncology,Preclinical,Program Lead 20,Exploratory,2024-10-18,2027-09-01
