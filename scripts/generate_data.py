@@ -85,6 +85,25 @@ def generate_milestones(programs):
             program["start_date"]
         )
 
+        # Select how far the program has progressed.
+        #
+        # -1:
+        #   No milestone has started.
+        #
+        # 0:
+        #   Candidate Selection is in progress.
+        #
+        # 1:
+        #   Candidate Selection is complete and
+        #   IND-Enabling Package is in progress.
+        #
+        # len(MILESTONE_NAMES):
+        #   All milestones are complete.
+        progress_position = random.randint(
+            -1,
+            len(MILESTONE_NAMES),
+        )
+
         for position, milestone_name in enumerate(
             MILESTONE_NAMES
         ):
@@ -100,18 +119,26 @@ def generate_milestones(programs):
                 days=forecast_delay
             )
 
-            milestone_status = random.choice(
-                [
-                    "Completed",
-                    "In Progress",
-                    "Not Started",
-                ]
-            )
+            # Enforce a logical milestone sequence.
+            if progress_position == len(MILESTONE_NAMES):
+                milestone_status = "Completed"
+
+            elif position < progress_position:
+                milestone_status = "Completed"
+
+            elif position == progress_position:
+                milestone_status = "In Progress"
+
+            else:
+                milestone_status = "Not Started"
 
             actual_date = ""
 
             if milestone_status == "Completed":
-                actual_delay = random.randint(-10, 20)
+                actual_delay = random.randint(
+                    -10,
+                    20,
+                )
 
                 actual_date = (
                     baseline_date
@@ -136,8 +163,12 @@ def generate_milestones(programs):
                     ),
                     "program_id": program["program_id"],
                     "milestone_name": milestone_name,
-                    "baseline_date": baseline_date.isoformat(),
-                    "forecast_date": forecast_date.isoformat(),
+                    "baseline_date": (
+                        baseline_date.isoformat()
+                    ),
+                    "forecast_date": (
+                        forecast_date.isoformat()
+                    ),
                     "actual_date": actual_date,
                     "milestone_status": milestone_status,
                     "milestone_type": milestone_type,
@@ -150,7 +181,10 @@ def generate_milestones(programs):
 
 
 def save_programs(programs):
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    DATA_DIR.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
 
     output_file = DATA_DIR / "programs.csv"
 
@@ -172,7 +206,10 @@ def save_programs(programs):
 
 
 def save_milestones(milestones):
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    DATA_DIR.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
 
     output_file = DATA_DIR / "milestones.csv"
 
